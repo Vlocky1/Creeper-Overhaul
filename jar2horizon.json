@@ -1,0 +1,116 @@
+{
+  "tool_version": "0.1.0",
+  "source_jar": "C:\\Users\\mateo\\AppData\\Roaming\\Jar2Horizon\\inputMods\\CreeperOverhaul-fabric-1.21.1-4.0.6.jar",
+  "source_sha512": "696ed6a972c49186f081c636d929f1058bbbe20e90faf1cb03937c4915a0583f258168b03ccf9d5b97a003c17cae4428cbfd94cfa250b059acb4f9b802af7e08",
+  "loader": "Fabric",
+  "source_minecraft": "1.21.1",
+  "game": "26.3",
+  "native": true,
+  "jar_layer": false,
+  "generated_item_defs": [
+    "assets/creeperoverhaul/items/badlands_creeper_spawn_egg.json",
+    "assets/creeperoverhaul/items/bamboo_creeper_spawn_egg.json",
+    "assets/creeperoverhaul/items/beach_creeper_spawn_egg.json",
+    "assets/creeperoverhaul/items/birch_creeper_spawn_egg.json",
+    "assets/creeperoverhaul/items/cave_creeper_spawn_egg.json",
+    "assets/creeperoverhaul/items/dark_oak_creeper_spawn_egg.json",
+    "assets/creeperoverhaul/items/desert_creeper_spawn_egg.json",
+    "assets/creeperoverhaul/items/dripstone_creeper_spawn_egg.json",
+    "assets/creeperoverhaul/items/hills_creeper_spawn_egg.json",
+    "assets/creeperoverhaul/items/jungle_creeper_spawn_egg.json",
+    "assets/creeperoverhaul/items/mushroom_creeper_spawn_egg.json",
+    "assets/creeperoverhaul/items/ocean_creeper_spawn_egg.json",
+    "assets/creeperoverhaul/items/plains_creeper_spawn_egg.json",
+    "assets/creeperoverhaul/items/savannah_creeper_spawn_egg.json",
+    "assets/creeperoverhaul/items/snowy_creeper_spawn_egg.json",
+    "assets/creeperoverhaul/items/spruce_creeper_spawn_egg.json",
+    "assets/creeperoverhaul/items/swamp_creeper_spawn_egg.json",
+    "assets/creeperoverhaul/items/tiny_cactus.json"
+  ],
+  "generated_lang_keys": [
+    "item.creeperoverhaul.plains_creeper_spawn_egg"
+  ],
+  "generated_loot_tables": [],
+  "block_templates": [
+    [
+      "creeperoverhaul:potted_tiny_cactus",
+      "minecraft:stone",
+      "défaut (pierre)"
+    ],
+    [
+      "creeperoverhaul:tiny_cactus",
+      "minecraft:stone",
+      "défaut (pierre)"
+    ]
+  ],
+  "item_templates": [
+    [
+      "creeperoverhaul:badlands_creeper_spawn_egg",
+      "minecraft:pig_spawn_egg"
+    ],
+    [
+      "creeperoverhaul:bamboo_creeper_spawn_egg",
+      "minecraft:pig_spawn_egg"
+    ],
+    [
+      "creeperoverhaul:beach_creeper_spawn_egg",
+      "minecraft:pig_spawn_egg"
+    ],
+    [
+      "creeperoverhaul:birch_creeper_spawn_egg",
+      "minecraft:pig_spawn_egg"
+    ],
+    [
+      "creeperoverhaul:cave_creeper_spawn_egg",
+      "minecraft:pig_spawn_egg"
+    ],
+    [
+      "creeperoverhaul:dark_oak_creeper_spawn_egg",
+      "minecraft:pig_spawn_egg"
+    ],
+    [
+      "creeperoverhaul:desert_creeper_spawn_egg",
+      "minecraft:pig_spawn_egg"
+    ],
+    [
+      "creeperoverhaul:dripstone_creeper_spawn_egg",
+      "minecraft:pig_spawn_egg"
+    ],
+    [
+      "creeperoverhaul:hills_creeper_spawn_egg",
+      "minecraft:pig_spawn_egg"
+    ],
+    [
+      "creeperoverhaul:jungle_creeper_spawn_egg",
+      "minecraft:pig_spawn_egg"
+    ],
+    [
+      "creeperoverhaul:mushroom_creeper_spawn_egg",
+      "minecraft:pig_spawn_egg"
+    ],
+    [
+      "creeperoverhaul:ocean_creeper_spawn_egg",
+      "minecraft:pig_spawn_egg"
+    ],
+    [
+      "creeperoverhaul:plains_creeper_spawn_egg",
+      "minecraft:pig_spawn_egg"
+    ],
+    [
+      "creeperoverhaul:savannah_creeper_spawn_egg",
+      "minecraft:pig_spawn_egg"
+    ],
+    [
+      "creeperoverhaul:snowy_creeper_spawn_egg",
+      "minecraft:pig_spawn_egg"
+    ],
+    [
+      "creeperoverhaul:spruce_creeper_spawn_egg",
+      "minecraft:pig_spawn_egg"
+    ],
+    [
+      "creeperoverhaul:swamp_creeper_spawn_egg",
+      "minecraft:pig_spawn_egg"
+    ]
+  ]
+}

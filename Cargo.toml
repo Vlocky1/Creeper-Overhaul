@@ -1,0 +1,16 @@
+# Généré par Jar2Horizon. Le SDK épinglé est récupéré par `cargo horizon-mod update`
+# dans .horizon/sdk/ ; ne dépends jamais des crates du jeu.
+[package]
+name = "creeperoverhaul"
+version = "4.0.6"
+edition = "2021"
+publish = false
+
+[lib]
+path = "src/lib.rs"
+
+[dependencies]
+horizon-mod-api = { path = ".horizon/sdk/horizon-mod-api" }
+
+[dev-dependencies]
+horizon-mod-api = { path = ".horizon/sdk/horizon-mod-api", features = ["testing"] }

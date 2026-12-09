@@ -1,0 +1,16 @@
+# Généré par Jar2Horizon — voir https://playhorizon.dev/docs/mod-manifest
+id = "creeperoverhaul"
+name = "Creeper Overhaul"
+version = "4.0.6"
+description = "Creeper Overhaul replaces the vanilla creeper with a variety of different biome-specific creeper types, some friendlier than others :)"
+authors = ["Artist/Creator - Joosh", "Dev - ThatGravyBoat"]
+license = "ARR"
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+ported_from = { id = "creeperoverhaul", version = "4.0.6", license = "ARR", url = "https://modrinth.com/mods?q=creeperoverhaul" }
+
+[native]
+game = "26.3"
+horizon = "0000000000000000000000000000000000000000"
+mixins = "0000000000000000000000000000000000000000"
